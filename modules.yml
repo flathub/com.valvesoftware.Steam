@@ -25,8 +25,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/vcrhonek/hwdata
-        tag: v0.412
-        commit: 816a9490ffcdad1929e0e53f79c500e1aeadd492
+        tag: v0.414
+        commit: bd71208464bc968670687bfd0fa1b70eaa833dae
         x-checker-data:
           type: json
           url: https://api.github.com/repos/vcrhonek/hwdata/releases/latest
